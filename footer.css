@@ -1,0 +1,36 @@
+    .footer {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+        height: 20vh;
+        margin-top: 100%;
+        border-style: solid;
+        border-width: 10px;
+        border-top-color: #667f14;
+        border-left-color: #82a11c;
+        border-right-color: #82a11c;
+        border-bottom-color: #82a11c;
+        background-color: #82a11c;
+        position: absolute;
+        padding: 20px 75px;
+        box-sizing: border-box;
+    }
+        .footer h1 {
+            color: antiquewhite;
+            font-size: 3rem;
+            font-family: 'Fuzzy Bubbles', cursive;
+        }
+
+        .footer p {
+            color: antiquewhite;
+            font-size: 1.5rem;
+            font-family: 'Fuzzy Bubbles', cursive;
+        }
+
+        .footer_content {
+            font-size: 2rem;
+            font-family: 'Fuzzy Bubbles', cursive;
+            color: antiquewhite;
+        }

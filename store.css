@@ -27,11 +27,15 @@
         flex-wrap: wrap;
         margin-top: 25vh;
         width: 100vw;
-        height: 100vh;
-        position: absolute;
+        height: auto;
+        position: relative;
         justify-content: center;
         align-items: center;
         gap: 30px;
+    }
+    body .footer {
+        position: relative;
+        margin-top: 2rem;
     }
         .shop_child {
             background-image: url('logo.png');

@@ -26,3 +26,15 @@
             width: 75vw;
             font-size: 1.5rem;
         }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .footer {
+            position: static !important;
+            margin-top: auto !important;
+        }
+        
