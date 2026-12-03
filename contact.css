@@ -10,7 +10,7 @@
             width: 60vw;
             height: 20vh;
             margin-top: 150px;
-            margin-left: 20px;
+            margin-left: 50px;
             border-style: solid;
             border-width: 10px;
             border-color: darkolivegreen;
@@ -63,15 +63,15 @@
         .bouncy_arm_container {
             display: flex;
             flex-direction: column;
-            margin-left: -110px;
+            margin-left: -75px;
             animation-name: bouncy;
-            animation-duration: 1s;
+            animation-duration: 2s;
             animation-iteration-count: infinite;
             animation-timing-function: ease-in-out;
         }
             .bouncy_arm1 {
                 background-image: url("pointing-arm-on-black-cut-out-transparent-png.webp");
-                width: 40vw;
+                width: 45vw;
                 height: 60vh;
                 margin-top: 450px;
                 background-color: transparent;
@@ -81,7 +81,7 @@
             }
             .bouncy_arm2 {
                 background-image: url("pointing-arm-on-black-cut-out-transparent-png.webp");
-                width: 40vw;
+                width: 45vw;
                 height: 60vh;
                 margin-top: -250px;
                 background-color: transparent;
@@ -91,7 +91,7 @@
             }
             .bouncy_arm3 {
                 background-image: url("pointing-arm-on-black-cut-out-transparent-png.webp");
-                width: 40vw;
+                width: 45vw;
                 height: 60vh;
                 margin-top: -250px;
                 background-color: transparent;
@@ -102,17 +102,17 @@
         .number {
             text-align: center;
             padding: 20px;
-            width: 37.5vw;
+            width: 35vw;
             height: 25vh;
-            margin-top: 700px;
+            margin-top: 800px;
             margin-left: -25px;
             background-color: rgba(255, 255, 255, 0.3);
             font-family: fuzzy bubbles;
-            color: white;
+            color: white/*make rainbow animation tmrw*/;
             font-size: 4rem;
             font-weight: 1000;
             animation-name: rainbow;
-            animation-duration: 1s;
+            animation-duration: 2s;
             animation-iteration-count: infinite;
             animation-timing-function: ease-in-out;
         }
@@ -138,12 +138,22 @@
         }
         @keyframes bouncy {
             0% {
-                transform: translateX(50px);
+                transform: translateX(0);
             }
-            50% {
+            25% {
                 transform: translateX(-50px);
             }
-            100% {
+            50% {
+                transform: translateX(0);
+            }
+            75% {
                 transform: translateX(50px);
             }
+            100% {
+                transform: translateX(0);
+            }
         }
+        body .footer {
+            position: absolute;
+            margin-top: 90%;
+    }

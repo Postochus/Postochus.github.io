@@ -1,4 +1,7 @@
-            /*image*/
+        /*image*/
+        body{
+            min-height: 200vh;
+        }
         .image {
             width: auto;
             height: 70vh;
@@ -26,4 +29,5 @@
             width: 75vw;
             font-size: 1.5rem;
         }
+
         
